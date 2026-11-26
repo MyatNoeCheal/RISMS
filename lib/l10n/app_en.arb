@@ -1,0 +1,702 @@
+{
+  "@@locale": "en",
+  "appTitle": "FL Bar Inventory",
+  "navHome": "Home",
+  "navWh": "WH",
+  "navSale": "Sale",
+  "navReports": "Reports",
+  "navSettings": "Settings",
+  "locWh": "WH",
+  "locSale": "Sale",
+  "ruleInvalidQuantity": "Quantity must be a whole number of 1 or more.",
+  "ruleInvalidPrice": "Price must be 0 or more.",
+  "ruleNoItems": "Add at least one product.",
+  "ruleProductNotFound": "Product not found.",
+  "ruleNotEnoughStock": "{product}: only {have} in {location} stock (you entered {wanted}).",
+  "@ruleNotEnoughStock": {
+    "placeholders": {
+      "product": {},
+      "have": {},
+      "location": {},
+      "wanted": {}
+    }
+  },
+  "ruleDayClosed": "{product}: already counted on {countDate}, so that date is closed. Use a later date.",
+  "@ruleDayClosed": {
+    "placeholders": {
+      "product": {},
+      "countDate": {}
+    }
+  },
+  "ruleWouldGoNegative": "{product}: only {have} in {location} stock, so undoing this would make stock negative.",
+  "@ruleWouldGoNegative": {
+    "placeholders": {
+      "product": {},
+      "have": {},
+      "location": {}
+    }
+  },
+  "ruleRecordNotFound": "Record not found (already deleted?).",
+  "ruleAlreadyVoided": "Not found or already voided.",
+  "ruleReasonRequired": "Please give a reason for a Correction / Other adjustment.",
+  "ruleDuplicateName": "That name already exists.",
+  "ruleWrongPin": "Wrong PIN.",
+  "rulePinTooShort": "The PIN must be 4 to 8 digits.",
+  "saleTabNew": "New sale",
+  "saleTabCount": "Daily count",
+  "countTitle": "Daily count",
+  "searchProduct": "Search product",
+  "cart": "Cart",
+  "cartEmpty": "Tap a product to add it",
+  "total": "Total",
+  "saveSale": "Save sale",
+  "saleSaved": "Sale saved",
+  "stockLabel": "Stock {n}",
+  "@stockLabel": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "outOfStock": "Out of stock",
+  "countSummary": "{date} · {counted} of {total} counted · {diffs, plural, =0{no differences} =1{1 difference} other{{diffs} differences}}",
+  "@countSummary": {
+    "placeholders": {
+      "date": {},
+      "counted": {},
+      "total": {},
+      "diffs": {
+        "type": "int"
+      }
+    }
+  },
+  "colProduct": "PRODUCT",
+  "colExpected": "EXPECTED",
+  "colPhysical": "PHYSICAL",
+  "colDiff": "DIFF",
+  "countingNow": "COUNTING NOW",
+  "pickProduct": "Select a product",
+  "countFormula": "Opening {opening} · Movements {moves} = Expected {expected}",
+  "@countFormula": {
+    "placeholders": {
+      "opening": {},
+      "moves": {},
+      "expected": {}
+    }
+  },
+  "keyDel": "Del",
+  "keyNext": "Next",
+  "saveCount": "Save count",
+  "countSaved": "Count saved: {saved} products, {diffs} with a difference.",
+  "@countSaved": {
+    "placeholders": {
+      "saved": {},
+      "diffs": {}
+    }
+  },
+  "countStale": "Records changed after this count. Count again.",
+  "whTitle": "WH (Warehouse)",
+  "whSubtitle": "Stock coming in and going out to Sale",
+  "unitsInWh": "UNITS IN WH",
+  "lowOrEmpty": "LOW OR EMPTY IN WH",
+  "lastWhCount": "LAST WH COUNT",
+  "never": "Never",
+  "whTabStock": "Stock",
+  "whTabPurchase": "Purchases",
+  "whTabTransfer": "Transfer to Sale",
+  "whTabCount": "WH Count",
+  "statusOk": "OK",
+  "statusLow": "Low",
+  "statusEmpty": "Empty",
+  "newPurchase": "New purchase",
+  "stockGoesIntoWh": "Stock goes into WH",
+  "supplier": "Supplier",
+  "date": "Date",
+  "note": "Note",
+  "optional": "optional",
+  "colQty": "QTY",
+  "colUnitCost": "UNIT COST",
+  "colLineTotal": "LINE TOTAL",
+  "lastCost": "Last cost {cost}",
+  "@lastCost": {
+    "placeholders": {
+      "cost": {}
+    }
+  },
+  "addProduct": "+ Add product",
+  "pickAProduct": "Choose a product",
+  "purchaseSummary": "{products} products · {units} units into WH",
+  "@purchaseSummary": {
+    "placeholders": {
+      "products": {},
+      "units": {}
+    }
+  },
+  "savePurchase": "Save purchase",
+  "cancel": "Cancel",
+  "purchaseSaved": "Purchase saved",
+  "transferTitle": "Transfer WH → Sale",
+  "transferHint": "Enter only the quantity Sale needs",
+  "summary": "SUMMARY",
+  "totalUnits": "TOTAL UNITS",
+  "noteOptional": "Note (optional)",
+  "noteHint": "e.g. Evening top-up",
+  "moveToSale": "Move to Sale",
+  "noWhStock": "No WH stock",
+  "whToSale": "WH {wh} → Sale {sale}",
+  "@whToSale": {
+    "placeholders": {
+      "wh": {},
+      "sale": {}
+    }
+  },
+  "transferSaved": "Moved {units} units to Sale",
+  "@transferSaved": {
+    "placeholders": {
+      "units": {}
+    }
+  },
+  "whCountSubtitle": "Count what is physically in the warehouse",
+  "categories": "CATEGORIES",
+  "allCategories": "All",
+  "quantity": "Quantity",
+  "ok": "OK",
+  "settingsSubtitle": "Products, categories and app options",
+  "tabProducts": "Products",
+  "tabCategories": "Categories",
+  "tabSizes": "Sizes",
+  "tabGeneral": "General",
+  "newProduct": "New product",
+  "editProduct": "Edit product",
+  "productName": "Product name",
+  "category": "Category",
+  "size": "Size",
+  "noSize": "No size",
+  "sellPrice": "Selling price (Ks)",
+  "active": "Active",
+  "inactive": "Inactive",
+  "save": "Save",
+  "addCategoryBtn": "+ New category",
+  "categoryName": "Category name",
+  "newCategory": "New category",
+  "addSizeBtn": "+ New size",
+  "sizeName": "Size name",
+  "newSize": "New size",
+  "rename": "Rename",
+  "productsCount": "{n} products",
+  "@productsCount": {
+    "placeholders": {
+      "n": {}
+    }
+  },
+  "addCategoryFirst": "Add a category first (Categories tab).",
+  "language": "Language",
+  "pinTitle": "PIN lock",
+  "pinOffHint": "No PIN is set. Anyone who picks up this device can open the app.",
+  "pinOnHint": "The app asks for the PIN when it is opened and after it was in the background.",
+  "setPin": "Set PIN",
+  "changePin": "Change PIN",
+  "removePin": "Remove PIN",
+  "currentPin": "Current PIN",
+  "newPin": "New PIN (4 to 8 digits)",
+  "repeatPin": "Repeat new PIN",
+  "pinMismatch": "The two PINs are different.",
+  "pinSaved": "PIN saved",
+  "pinRemoved": "PIN removed",
+  "lockNow": "Lock now",
+  "enterPin": "Enter PIN",
+  "unlock": "Unlock",
+  "pinWarning": "Keep your PIN safe. If it is forgotten, the app cannot be opened.",
+  "ruleNameRequired": "Please enter a name.",
+  "ruleStillInStock": "{product} still has {have} in stock. Bring it to 0 before hiding it.",
+  "@ruleStillInStock": {
+    "placeholders": {
+      "product": {},
+      "have": {}
+    }
+  },
+  "ruleInUse": "{name} is still used by active products. Hide or change those first.",
+  "@ruleInUse": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "repTitle": "Reports",
+  "repSubtitle": "Sales, profit and stock over a period",
+  "repDaily": "Daily",
+  "repPurchases": "Purchases",
+  "repSales": "Sales",
+  "repTransfers": "Transfers",
+  "repStock": "Stock",
+  "repFoc": "FOC",
+  "repDamaged": "Damaged / Lost",
+  "repProfit": "Profit",
+  "repMonthly": "Monthly",
+  "rangeThisMonth": "This month",
+  "rangeLastMonth": "Last month",
+  "rangeCustom": "Custom range",
+  "colSales": "Sales",
+  "colUnits": "Units",
+  "colPurchases": "Purchases",
+  "colRevenue": "Sales",
+  "colCost": "Cost",
+  "colProfit": "Profit",
+  "colMargin": "Margin",
+  "colLocation": "Location",
+  "colKind": "Kind",
+  "colDirection": "Direction",
+  "colMonth": "Month",
+  "colStockTotal": "Total",
+  "colStockValue": "Value",
+  "adjDamaged": "Damaged",
+  "adjLost": "Lost",
+  "adjFound": "Found",
+  "adjCorrection": "Correction",
+  "adjOther": "Other",
+  "dirReceived": "Received",
+  "dirGiven": "Given",
+  "repSalesPerDay": "Sales per day",
+  "repTopProducts": "Top products",
+  "repNoData": "Nothing to show for this period.",
+  "repStockNow": "Stock right now, valued at the latest purchase cost. The date range does not apply.",
+  "exportCsv": "Export CSV",
+  "exportPdf": "Export PDF",
+  "printReport": "Print",
+  "savedTo": "Saved to {path}",
+  "exportFailed": "Could not export: {error}",
+  "pdfFontMissing": "Burmese text needs a font file in assets/fonts (see README there); the PDF used a basic font.",
+  "@savedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "@exportFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "delete": "Delete",
+  "deleteTitle": "Delete {name}?",
+  "deleteConfirm": "This cannot be undone.",
+  "ruleHasHistory": "{name} has stock, sales or purchase history, so it cannot be deleted. Turn off Active to hide it instead.",
+  "ruleHasProducts": "{name} still has products (including hidden ones). Delete or move those products first.",
+  "@deleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@ruleHasHistory": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@ruleHasProducts": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tabSuppliers": "Suppliers",
+  "addSupplierBtn": "+ New supplier",
+  "supplierName": "Supplier name",
+  "newSupplier": "New supplier",
+  "purchasesCount": "{n} purchases",
+  "tabHistory": "History",
+  "purchaseHistory": "Purchase history",
+  "purchaseHistoryHint": "Past purchases. Open one to void it.",
+  "noRecords": "No records yet.",
+  "saleNo": "Sale #{id}",
+  "purchaseNo": "Purchase #{id}",
+  "voidedLabel": "Voided",
+  "voidBtn": "Void",
+  "close": "Close",
+  "voidTitle": "Void this record?",
+  "voidConfirm": "The stock it changed is reversed. The record stays in history marked Voided, and you can delete it afterwards.",
+  "recordVoided": "Record voided",
+  "recordDeleted": "Record deleted",
+  "ruleNotVoided": "Only a voided record can be deleted. Void it first.",
+  "@purchasesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@saleNo": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "@purchaseNo": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTodaySales": "TODAY'S SALES",
+  "homeTodayProfit": "TODAY'S PROFIT",
+  "homeThisMonth": "SALES THIS MONTH",
+  "homeSalesCount": "{n} sales",
+  "homeYesterday": "yesterday {amount}",
+  "homeLowTitle": "Running low in WH",
+  "homeNothingLow": "Nothing is running low.",
+  "homeRecentSales": "Recent sales",
+  "homeCountDone": "Sale stock has been counted today.",
+  "homeCountPending": "Sale stock has not been counted today.",
+  "@homeSalesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@homeYesterday": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "itemsCount": "{n} items",
+  "viewCart": "View cart",
+  "@itemsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupTitle": "Backup and restore",
+  "backupHint": "Save a copy of all your data, or load a copy made on another device. Restoring replaces everything on this device, including the PIN.",
+  "backupNow": "Back up now",
+  "restoreBtn": "Restore",
+  "backupSaved": "Backup saved: {path}",
+  "backupFailed": "Backup failed: {error}",
+  "restoreTitle": "Restore this backup?",
+  "restoreConfirm": "All data on this device will be replaced by the backup. A safety copy of the current data is saved first.",
+  "restoreDone": "Restore finished",
+  "restoreDoneBody": "The data was restored. The app will close now. Open it again to continue.",
+  "closeApp": "Close app",
+  "ruleBadBackup": "This is not a valid FL Bar Inventory backup, or it comes from a newer version of the app.",
+  "@backupSaved": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "@backupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "modeBar": "Bar",
+  "modeKitchen": "Kitchen",
+  "tabKitchenItems": "Kitchen items",
+  "kitchenSoon": "This part comes in the next step.",
+  "kitchenWhSubtitle": "Main warehouse for Kitchen, BBQ and Staff",
+  "kitchenPurchaseHint": "Bought goods go into the kitchen main WH",
+  "itemNew": "New item",
+  "itemEdit": "Edit item",
+  "itemName": "Item name",
+  "itemKindWet": "Wet",
+  "itemKindDry": "Dry",
+  "itemBuyUnit": "Buying unit",
+  "itemUseUnit": "Stock / use unit",
+  "itemFactor": "1 {buy} equals how many {use}?",
+  "itemUnitHint": "Pick or type a unit",
+  "addItemBtn": "+ Add item",
+  "itemConversion": "1 {buy} = {n} {use}",
+  "kitchenItemsEmpty": "No items yet. Add them in Main WH > Manage > Items.",
+  "pickAnItem": "Choose an item",
+  "addItemLine": "+ Add item",
+  "qtyIn": "Quantity ({unit})",
+  "pricePer": "Price per {unit} (Ks)",
+  "intoStock": "= {qty} {unit} into WH",
+  "stockValue": "Stock value",
+  "itemsInStock": "Items in stock",
+  "homePurchasesMonth": "Purchases this month",
+  "homeRecentPurchases": "Recent purchases",
+  "ruleUnitRequired": "Enter both the buying unit and the use unit.",
+  "@itemFactor": {
+    "placeholders": {
+      "buy": {
+        "type": "String"
+      },
+      "use": {
+        "type": "String"
+      }
+    }
+  },
+  "@itemConversion": {
+    "placeholders": {
+      "buy": {
+        "type": "String"
+      },
+      "use": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@qtyIn": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "@pricePer": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "@intoStock": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "locKitchen": "Kitchen",
+  "locBbq": "BBQ",
+  "locStaff": "Staff",
+  "kTransferTitle": "Transfer WH → Kitchen / BBQ",
+  "kTransferHint": "Enter only what the section needs",
+  "kMoveTo": "Move to {loc}",
+  "kTransferSaved": "Moved {n} items to {loc}",
+  "searchItem": "Search item",
+  "tabTransfers": "Transfers",
+  "kTransfersHint": "Past moves. Tap one to edit or delete it.",
+  "@kMoveTo": {
+    "placeholders": {
+      "loc": {
+        "type": "String"
+      }
+    }
+  },
+  "@kTransferSaved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "loc": {
+        "type": "String"
+      }
+    }
+  },
+  "tabMenu": "Menu & recipes",
+  "addMenuBtn": "+ Add menu item",
+  "menuNew": "New menu item",
+  "menuEdit": "Edit menu item",
+  "menuName": "Dish name",
+  "menuPrice": "Selling price (Ks)",
+  "recipeTitle": "Recipe (used by ONE serving)",
+  "recipeEmpty": "No ingredients yet. Selling this dish will not use any stock.",
+  "recipeAdd": "+ Add ingredient",
+  "recipeCost": "Ingredient cost per serving: {cost} Ks",
+  "recipeMargin": "Margin per serving: {margin} Ks",
+  "ingredientsCount": "{n} ingredients",
+  "servingsCount": "{n} servings",
+  "menuEmpty": "No dishes here yet. Add them in Manage > Menu & recipes.",
+  "ruleInRecipe": "{name} is used in a recipe. Remove it from the recipe first.",
+  "@recipeCost": {
+    "placeholders": {
+      "cost": {
+        "type": "String"
+      }
+    }
+  },
+  "@recipeMargin": {
+    "placeholders": {
+      "margin": {
+        "type": "String"
+      }
+    }
+  },
+  "@ingredientsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@servingsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@ruleInRecipe": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "repKSales": "Sales by dish",
+  "repKBalance": "Section stock",
+  "colDish": "Dish",
+  "colItem": "Item",
+  "colReceived": "Received",
+  "colUsed": "Used",
+  "colRemaining": "Remaining",
+  "navStaff": "Staff",
+  "staffTabEmployees": "Employees",
+  "staffTabAttendance": "Attendance",
+  "staffTabSalary": "Salary",
+  "staffTabFood": "Staff food",
+  "addEmployeeBtn": "+ Add employee",
+  "empNew": "New employee",
+  "empEdit": "Edit employee",
+  "empName": "Name",
+  "empPosition": "Position",
+  "empPhone": "Phone",
+  "empSalary": "Monthly salary (Ks)",
+  "empNone": "No employees yet. Add them in the Employees tab.",
+  "attPresent": "Present",
+  "attLate": "Late",
+  "attLeave": "Leave",
+  "attAbsent": "Absent",
+  "attDayView": "Day",
+  "attMonthView": "Month",
+  "salPaid": "Paid",
+  "salNotPaid": "Not paid yet",
+  "salPay": "Pay",
+  "salBase": "Base salary (Ks)",
+  "salBonus": "Bonus (Ks)",
+  "salDeduction": "Deduction (Ks)",
+  "salNet": "Net: {net} Ks",
+  "salPaidOn": "Paid on {date}",
+  "salPayTitle": "Pay salary: {name}",
+  "salSaved": "Salary recorded",
+  "salPaidHeader": "Paid this month",
+  "salUnpaidHeader": "Not paid yet",
+  "foodFromWh": "From WH",
+  "foodExternal": "Bought outside",
+  "foodIssueTitle": "Staff food from Staff stock and shared items",
+  "foodExtTitle": "Staff food bought outside",
+  "foodDesc": "What was bought",
+  "foodAmount": "Amount (Ks)",
+  "foodSaved": "Staff food recorded",
+  "foodMonthWh": "From WH",
+  "foodMonthExt": "Bought outside",
+  "foodMonthTotal": "Total this month",
+  "foodAddItem": "+ Add item",
+  "foodNoStock": "Nothing to take. Transfer items from the Main WH to Staff first.",
+  "foodAvail": "Available: {qty} {unit}",
+  "ruleSalaryExists": "This month is already paid for this employee. Void that payment first.",
+  "@salNet": {
+    "placeholders": {
+      "net": {
+        "type": "String"
+      }
+    }
+  },
+  "@salPaidOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@salPayTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@foodAvail": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "repSPayroll": "Salaries paid",
+  "repSFood": "Staff food",
+  "colEmployee": "Employee",
+  "colNet": "Net paid",
+  "colSource": "Source",
+  "bbqStockHint": "What is in BBQ now",
+  "bbqReceivedHint": "Moved in from the Kitchen main WH. Tap one to edit or delete it.",
+  "bbqNoStock": "Nothing in BBQ yet. Transfer items from Kitchen > WH.",
+  "sampleTitle": "Sample data",
+  "sampleBody": "Fills Bar, Kitchen, BBQ and Staff with a few days of example records so you can see how everything works. Back up first: sample records are real records and can only be removed one by one (void, then delete) or by restoring a backup.",
+  "sampleBtn": "Load sample data",
+  "sampleConfirm": "Add sample records to this device?",
+  "sampleDone": "Sample data added. Open Bar, Kitchen, BBQ and Staff from the main menu to look around.",
+  "sampleAlready": "Sample data was not added: the Kitchen already has items.",
+  "modeJuice": "Juice",
+  "comingSoon": "Coming soon",
+  "juiceSoon": "The Juice module is not built yet.",
+  "landingMenu": "Main menu",
+  "whPickTitle": "Which warehouse?",
+  "whBarLabel": "Bar warehouse",
+  "whKitchenLabel": "Kitchen main warehouse",
+  "navManage": "Manage",
+  "manageTitle": "Product management",
+  "manageSubtitle": "Add, edit and remove products and setup",
+  "modeMainWh": "Main WH",
+  "tabWhItems": "Items",
+  "deptStockHint": "What is in {dept} now",
+  "deptReceivedHint": "Moved in from the Main WH. Tap one to edit or delete it.",
+  "deptNoStock": "Nothing in {dept} yet. Transfer items from the Main WH.",
+  "itemShared": "Shared by all",
+  "itemSharedHint": "Used by every department (Kitchen, BBQ and Staff). Transfer it to each one from the Main WH.",
+  "menuPacking": "Packing charge per serving (Ks)",
+  "menuPackingHint": "Added as a service charge when the bill is Take away.",
+  "orderEatIn": "Eat in",
+  "orderTakeAway": "Take away",
+  "packingCharge": "Packing (service charge)",
+  "packingShort": "Packing {amount} Ks",
+  "@deptStockHint": {"placeholders": {"dept": {"type": "String"}}},
+  "@deptNoStock": {"placeholders": {"dept": {"type": "String"}}},
+  "@packingShort": {"placeholders": {"amount": {"type": "String"}}},
+  "transferSharedNote": "Shared items not listed here: {n}. They are used straight from the Main WH and never transferred.",
+  "@transferSharedNote": {"placeholders": {"n": {"type": "int"}}},
+  "editBtn": "Edit",
+  "editTitle": "Edit {name}",
+  "@editTitle": {"placeholders": {"name": {"type": "String"}}},
+  "editQty": "Quantity",
+  "editPrice": "Price",
+  "editRemoveLine": "Remove this line",
+  "editSaveChanges": "Save changes",
+  "recordUpdated": "Changes saved",
+  "deleteRecordConfirm": "The record is removed and the stock goes back as if it never happened. This cannot be undone.",
+  "editDestination": "Move to",
+  "editOrderType": "Order type",
+  "locJuice": "Juice",
+  "locPounded": "Pounded",
+  "itemGroupJuice": "Juice",
+  "itemGroupVegetable": "Vegetable",
+  "landingWarehouses": "Warehouse management",
+  "landingDepartments": "Departments",
+  "landingMainWhSub": "Central warehouse",
+  "landingBarSub": "Independent bar WH"
+}
